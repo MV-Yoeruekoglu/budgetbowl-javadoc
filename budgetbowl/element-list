@@ -1,0 +1,16 @@
+pp.budgetbowl.app
+pp.budgetbowl.app.gui
+pp.budgetbowl.app.i18n
+pp.budgetbowl.client
+pp.budgetbowl.eventbus
+pp.budgetbowl.i18n
+pp.budgetbowl.model
+pp.budgetbowl.network
+pp.budgetbowl.server
+pp.budgetbowl.signals
+pp.jme
+pp.jme.assets
+pp.jme.dialog
+pp.jme.model
+pp.util
+pp.util.preference
