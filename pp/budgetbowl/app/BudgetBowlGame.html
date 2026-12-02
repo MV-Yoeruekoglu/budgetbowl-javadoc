@@ -76,10 +76,11 @@ loadScripts(document, 'script');</script>
 <li><a href="#getControl()" tabindex="0">getControl()</a></li>
 <li><a href="#getEventBus()" tabindex="0">getEventBus()</a></li>
 <li><a href="#getAppearances()" tabindex="0">getAppearances()</a></li>
-<li><a href="#hostGame(java.lang.String,int)" tabindex="0">hostGame(String, int)</a></li>
+<li><a href="#hostGame(int)" tabindex="0">hostGame(int)</a></li>
 <li><a href="#joinGame(java.lang.String,int)" tabindex="0">joinGame(String, int)</a></li>
 <li><a href="#closeGame()" tabindex="0">closeGame()</a></li>
 <li><a href="#closeApp()" tabindex="0">closeApp()</a></li>
+<li><a href="#getGameSound()" tabindex="0">getGameSound()</a></li>
 <li><a href="#simpleUpdate(float)" tabindex="0">simpleUpdate(float)</a></li>
 <li><a href="#requestClose(boolean)" tabindex="0">requestClose(boolean)</a></li>
 </ol>
@@ -117,7 +118,7 @@ loadScripts(document, 'script');</script>
  <ul>
    <li>creation of the client control (<a href="../client/ClientControl.html" title="class in pp.budgetbowl.client"><code>ClientControl</code></a>) and the <a href="../eventbus/EventBus.html" title="class in pp.budgetbowl.eventbus"><code>EventBus</code></a>,</li>
    <li>coordination of session startup and shutdown via <code>SessionCoordinator</code>,</li>
-   <li>sound effects and background music via <code>GameSound</code>,</li>
+   <li>sound effects and background music via <a href="GameSound.html" title="class in pp.budgetbowl.app"><code>GameSound</code></a>,</li>
    <li>initialization of Lemur and preloading of the assets,</li>
    <li>installation of the GUI layer via <a href="gui/GUI.html#attachGuis(pp.budgetbowl.app.BudgetBowlGame)"><code>GUI.attachGuis(BudgetBowlGame)</code></a>,</li>
    <li>display of informational and error messages via <code>NotificationState</code>,</li>
@@ -206,38 +207,45 @@ loadScripts(document, 'script');</script>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Returns the event bus.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#hostGame(java.lang.String,int)" class="member-name-link">hostGame</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- int&nbsp;port)</code></div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="GameSound.html" title="class in pp.budgetbowl.app">GameSound</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getGameSound()" class="member-name-link">getGameSound</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Hosts a game: triggers <code>ui:toggleHost(name, port)</code> on the client control and lets
+<div class="block">Returns the sound output, e.g., to bind the audio settings of the game menu or to start the
+ looping sounds of the stadium.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#hostGame(int)" class="member-name-link">hostGame</a><wbr>(int&nbsp;port)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Hosts a game: triggers <code>ui:toggleHost(port)</code> on the client control and lets
  the <code>SessionCoordinator</code> start the local server and connect to it.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#joinGame(java.lang.String,int)" class="member-name-link">joinGame</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#joinGame(java.lang.String,int)" class="member-name-link">joinGame</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;host,
  int&nbsp;port)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Joins a game: triggers <code>ui:join(name, port)</code> on the client control and lets the
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Joins a game: triggers <code>ui:join(host, port)</code> on the client control and lets the
  <code>SessionCoordinator</code> connect to the server.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#main(java.lang.String%5B%5D)" class="member-name-link">main</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>[]&nbsp;args)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#main(java.lang.String%5B%5D)" class="member-name-link">main</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>[]&nbsp;args)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
 <div class="block">Application entry point.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#requestClose(boolean)" class="member-name-link">requestClose</a><wbr>(boolean&nbsp;esc)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Suppresses the default Escape-key shutdown behavior.</div>
-</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#simpleInitApp()" class="member-name-link">simpleInitApp</a>()</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#requestClose(boolean)" class="member-name-link">requestClose</a><wbr>(boolean&nbsp;esc)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Quits the game when the trainer closes the window (the "x" of the window): triggers
+ <code>ui:quitApplication()</code> and stops the application, like "Quit" in the main menu and in
+ the game menu.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#simpleInitApp()" class="member-name-link">simpleInitApp</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Performs graphical and infrastructural bootstrap.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#simpleUpdate(float)" class="member-name-link">simpleUpdate</a><wbr>(float&nbsp;tpf)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#simpleUpdate(float)" class="member-name-link">simpleUpdate</a><wbr>(float&nbsp;tpf)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Advances the client control and applies changed audio settings once per frame.</div>
 </div>
 </div>
@@ -372,12 +380,11 @@ loadScripts(document, 'script');</script>
 </section>
 </li>
 <li>
-<section class="detail" id="hostGame(java.lang.String,int)">
+<section class="detail" id="hostGame(int)">
 <h3>hostGame</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">hostGame</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
- int&nbsp;port)</span></div>
-<div class="block">Hosts a game: triggers <code>ui:toggleHost(name, port)</code> on the client control and lets
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">hostGame</span><wbr><span class="parameters">(int&nbsp;port)</span></div>
+<div class="block">Hosts a game: triggers <code>ui:toggleHost(port)</code> on the client control and lets
  the <code>SessionCoordinator</code> start the local server and connect to it.
 
  <p>
@@ -386,7 +393,6 @@ loadScripts(document, 'script');</script>
  </p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>name</code> - name of the game to host</dd>
 <dd><code>port</code> - server port</dd>
 </dl>
 </div>
@@ -396,13 +402,13 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="joinGame(java.lang.String,int)">
 <h3>joinGame</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">joinGame</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">joinGame</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;host,
  int&nbsp;port)</span></div>
-<div class="block">Joins a game: triggers <code>ui:join(name, port)</code> on the client control and lets the
+<div class="block">Joins a game: triggers <code>ui:join(host, port)</code> on the client control and lets the
  <code>SessionCoordinator</code> connect to the server.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>name</code> - name of the game to join</dd>
+<dd><code>host</code> - IP address or host name of the server</dd>
 <dd><code>port</code> - server port</dd>
 </dl>
 </div>
@@ -433,6 +439,20 @@ loadScripts(document, 'script');</script>
 </section>
 </li>
 <li>
+<section class="detail" id="getGameSound()">
+<h3>getGameSound</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="GameSound.html" title="class in pp.budgetbowl.app">GameSound</a></span>&nbsp;<span class="element-name">getGameSound</span>()</div>
+<div class="block">Returns the sound output, e.g., to bind the audio settings of the game menu or to start the
+ looping sounds of the stadium.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>the sound output</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
 <section class="detail" id="simpleUpdate(float)">
 <h3>simpleUpdate</h3>
 <div class="horizontal-scroll">
@@ -452,8 +472,16 @@ loadScripts(document, 'script');</script>
 <h3>requestClose</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">requestClose</span><wbr><span class="parameters">(boolean&nbsp;esc)</span></div>
-<div class="block">Suppresses the default Escape-key shutdown behavior. Shutdown is initiated
- explicitly through the user interface.</div>
+<div class="block">Quits the game when the trainer closes the window (the "x" of the window): triggers
+ <code>ui:quitApplication()</code> and stops the application, like "Quit" in the main menu and in
+ the game menu. A running session is closed, so the opponent is informed that the
+ connection has been lost.
+
+ <p>
+ A close request originating from the Escape key is ignored, because the Escape key opens
+ the <code>GameMenu</code>. The window system may repeat the request until the application has
+ stopped; only the first one is handled.
+ </p></div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code>requestClose</code>&nbsp;in interface&nbsp;<code>com.jme3.system.SystemListener</code></dd>

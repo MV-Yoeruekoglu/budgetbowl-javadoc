@@ -64,13 +64,13 @@ loadScripts(document, 'script');</script>
 <li><a href="#method-summary" tabindex="0">Method Summary</a></li>
 <li><a href="#field-detail" tabindex="0">Field Details</a>
 <ol class="toc-list">
-<li><a href="#DEFAULT_NAME" tabindex="0">DEFAULT_NAME</a></li>
+<li><a href="#DEFAULT_HOST" tabindex="0">DEFAULT_HOST</a></li>
 <li><a href="#DEFAULT_PORT" tabindex="0">DEFAULT_PORT</a></li>
 </ol>
 </li>
 <li><a href="#method-detail" tabindex="0">Method Details</a>
 <ol class="toc-list">
-<li><a href="#getDefaultName()" tabindex="0">getDefaultName()</a></li>
+<li><a href="#getDefaultHost()" tabindex="0">getDefaultHost()</a></li>
 <li><a href="#getDefaultPort()" tabindex="0">getDefaultPort()</a></li>
 <li><a href="#isHosting()" tabindex="0">isHosting()</a></li>
 </ol>
@@ -101,9 +101,9 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-second">Field</div>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
-<div class="col-second even-row-color"><code><a href="#DEFAULT_NAME" class="member-name-link">DEFAULT_NAME</a></code></div>
+<div class="col-second even-row-color"><code><a href="#DEFAULT_HOST" class="member-name-link">DEFAULT_HOST</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">Game name proposed in the connection area.</div>
+<div class="block">Server address proposed in the connection area.</div>
 </div>
 <div class="col-first odd-row-color"><code>static final int</code></div>
 <div class="col-second odd-row-color"><code><a href="#DEFAULT_PORT" class="member-name-link">DEFAULT_PORT</a></code></div>
@@ -125,9 +125,9 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#getDefaultName()" class="member-name-link">getDefaultName</a>()</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#getDefaultHost()" class="member-name-link">getDefaultHost</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
-<div class="block">Returns the game name proposed in the connection area.</div>
+<div class="block">Returns the server address proposed in the connection area.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default int</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#getDefaultPort()" class="member-name-link">getDefaultPort</a>()</code></div>
@@ -155,16 +155,16 @@ loadScripts(document, 'script');</script>
 <h2>Field Details</h2>
 <ul class="member-list">
 <li>
-<section class="detail" id="DEFAULT_NAME">
-<h3>DEFAULT_NAME</h3>
+<section class="detail" id="DEFAULT_HOST">
+<h3>DEFAULT_HOST</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">DEFAULT_NAME</span></div>
-<div class="block">Game name proposed in the connection area.</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">DEFAULT_HOST</span></div>
+<div class="block">Server address proposed in the connection area.</div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
 <ul class="tag-list">
-<li><a href="../../../constant-values.html#pp.budgetbowl.client.MainMenuViewModel.DEFAULT_NAME">Constant Field Values</a></li>
+<li><a href="../../../constant-values.html#pp.budgetbowl.client.MainMenuViewModel.DEFAULT_HOST">Constant Field Values</a></li>
 </ul>
 </dd>
 </dl>
@@ -197,14 +197,14 @@ loadScripts(document, 'script');</script>
 <h2>Method Details</h2>
 <ul class="member-list">
 <li>
-<section class="detail" id="getDefaultName()">
-<h3>getDefaultName</h3>
+<section class="detail" id="getDefaultHost()">
+<h3>getDefaultHost</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">getDefaultName</span>()</div>
-<div class="block">Returns the game name proposed in the connection area.</div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/23/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">getDefaultHost</span>()</div>
+<div class="block">Returns the server address proposed in the connection area.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the game name proposed in the connection area</dd>
+<dd>the server address proposed in the connection area</dd>
 </dl>
 </div>
 </section>

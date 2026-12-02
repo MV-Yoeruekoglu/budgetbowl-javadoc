@@ -174,11 +174,11 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Registers the animation of touchdowns.</div>
 </dd>
-<dt><a href="pp/budgetbowl/server/QueuedServerControl.html#addTrainer(java.lang.Object,java.util.function.Consumer,java.lang.String)" class="member-name-link">addTrainer(Object, Consumer&lt;ServerSignal&gt;, String)</a> - Method in class pp.budgetbowl.server.<a href="pp/budgetbowl/server/QueuedServerControl.html" title="class in pp.budgetbowl.server">QueuedServerControl</a></dt>
+<dt><a href="pp/budgetbowl/server/QueuedServerControl.html#addTrainer(java.lang.Object,java.util.function.Consumer)" class="member-name-link">addTrainer(Object, Consumer&lt;ServerSignal&gt;)</a> - Method in class pp.budgetbowl.server.<a href="pp/budgetbowl/server/QueuedServerControl.html" title="class in pp.budgetbowl.server">QueuedServerControl</a></dt>
 <dd>
 <div class="block">Queues the join request of a new client.</div>
 </dd>
-<dt><a href="pp/budgetbowl/server/ServerControl.html#addTrainer(java.lang.Object,java.util.function.Consumer,java.lang.String)" class="member-name-link">addTrainer(Object, Consumer&lt;ServerSignal&gt;, String)</a> - Method in class pp.budgetbowl.server.<a href="pp/budgetbowl/server/ServerControl.html" title="class in pp.budgetbowl.server">ServerControl</a></dt>
+<dt><a href="pp/budgetbowl/server/ServerControl.html#addTrainer(java.lang.Object,java.util.function.Consumer)" class="member-name-link">addTrainer(Object, Consumer&lt;ServerSignal&gt;)</a> - Method in class pp.budgetbowl.server.<a href="pp/budgetbowl/server/ServerControl.html" title="class in pp.budgetbowl.server">ServerControl</a></dt>
 <dd>
 <div class="block">A client wants to join the match.</div>
 </dd>
@@ -320,6 +320,18 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">The ball.</div>
 </dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#BALL_CATCH" class="member-name-link">BALL_CATCH</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">The ball is caught.</div>
+</dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#BALL_DROP" class="member-name-link">BALL_DROP</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">The ball hits the ground and bounces.</div>
+</dd>
+<dt><a href="pp/budgetbowl/signals/BlockResultSignal.html#ballPos()" class="member-name-link">ballPos()</a> - Method in record class pp.budgetbowl.signals.<a href="pp/budgetbowl/signals/BlockResultSignal.html" title="class in pp.budgetbowl.signals">BlockResultSignal</a></dt>
+<dd>
+<div class="block">Returns the value of the <a href="./pp/budgetbowl/signals/BlockResultSignal.html#param-ballPos"><code>ballPos</code></a> record component.</div>
+</dd>
 <dt><a href="pp/budgetbowl/signals/HandOffResultSignal.html#ballPos()" class="member-name-link">ballPos()</a> - Method in record class pp.budgetbowl.signals.<a href="pp/budgetbowl/signals/HandOffResultSignal.html" title="class in pp.budgetbowl.signals">HandOffResultSignal</a></dt>
 <dd>
 <div class="block">Returns the value of the <a href="./pp/budgetbowl/signals/HandOffResultSignal.html#param-ballPos"><code>ballPos</code></a> record component.</div>
@@ -388,7 +400,7 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Result of a block.</div>
 </dd>
-<dt><a href="pp/budgetbowl/signals/BlockResultSignal.html#%3Cinit%3E(int,pp.util.IntPoint%5B%5D,pp.budgetbowl.model.BlockDie,pp.budgetbowl.model.Zustand,boolean)" class="member-name-link">BlockResultSignal(int, IntPoint[], BlockDie, Zustand, boolean)</a> - Constructor for record class pp.budgetbowl.signals.<a href="pp/budgetbowl/signals/BlockResultSignal.html" title="class in pp.budgetbowl.signals">BlockResultSignal</a></dt>
+<dt><a href="pp/budgetbowl/signals/BlockResultSignal.html#%3Cinit%3E(int,pp.util.IntPoint%5B%5D,pp.budgetbowl.model.BlockDie,pp.budgetbowl.model.Zustand,pp.util.IntPoint%5B%5D,boolean)" class="member-name-link">BlockResultSignal(int, IntPoint[], BlockDie, Zustand, IntPoint[], boolean)</a> - Constructor for record class pp.budgetbowl.signals.<a href="pp/budgetbowl/signals/BlockResultSignal.html" title="class in pp.budgetbowl.signals">BlockResultSignal</a></dt>
 <dd>
 <div class="block">Creates an instance of a <code>BlockResultSignal</code> record class.</div>
 </dd>
@@ -420,6 +432,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/model/Boost.html" class="type-name-link" title="enum class in pp.budgetbowl.model">Boost</a> - Enum Class in <a href="pp/budgetbowl/model/package-summary.html">pp.budgetbowl.model</a></dt>
 <dd>
 <div class="block">Attributes that can receive a temporary bonus, e.g.</div>
+</dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#BOOST" class="member-name-link">BOOST</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">A boost field (rune stone) or a special ability is activated.</div>
 </dd>
 <dt><a href="pp/budgetbowl/model/BoostFeld.html" class="type-name-link" title="class in pp.budgetbowl.model">BoostFeld</a> - Class in <a href="pp/budgetbowl/model/package-summary.html">pp.budgetbowl.model</a></dt>
 <dd>
@@ -643,6 +659,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Takes the ball out of play, e.g.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/gui/GuiStyle.ButtonSounds.html#click()" class="member-name-link">click()</a> - Method in interface pp.budgetbowl.app.gui.<a href="pp/budgetbowl/app/gui/GuiStyle.ButtonSounds.html" title="interface in pp.budgetbowl.app.gui">GuiStyle.ButtonSounds</a></dt>
+<dd>
+<div class="block">Plays the click of a button.</div>
+</dd>
 <dt><a href="pp/budgetbowl/client/ClientControl.html#clickBench()" class="member-name-link">clickBench()</a> - Method in class pp.budgetbowl.client.<a href="pp/budgetbowl/client/ClientControl.html" title="class in pp.budgetbowl.client">ClientControl</a></dt>
 <dd>
 <div class="block"><code>ui:clickBench()</code>: puts the selected figure back on the bench.</div>
@@ -681,7 +701,7 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="pp/budgetbowl/network/ClientNetworkSupport.html" class="type-name-link" title="class in pp.budgetbowl.network">ClientNetworkSupport</a> - Class in <a href="pp/budgetbowl/network/package-summary.html">pp.budgetbowl.network</a></dt>
 <dd>
-<div class="block">Client-side networking facade for one Battleship client connection.</div>
+<div class="block">Client-side networking facade for one Budget Bowl client connection.</div>
 </dd>
 <dt><a href="pp/budgetbowl/network/ClientNetworkSupport.html#%3Cinit%3E(pp.budgetbowl.client.ClientControl,pp.util.NotificationListener,java.util.function.Consumer)" class="member-name-link">ClientNetworkSupport(ClientControl, NotificationListener&lt;GameKey&gt;, Consumer&lt;Runnable&gt;)</a> - Constructor for class pp.budgetbowl.network.<a href="pp/budgetbowl/network/ClientNetworkSupport.html" title="class in pp.budgetbowl.network">ClientNetworkSupport</a></dt>
 <dd>
@@ -703,6 +723,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Closes a hosted game: triggers <code>ui:toggleHost()</code> on the client control and lets the
  <code>SessionCoordinator</code> disconnect and stop the local server.</div>
+</dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#COIN_TOSS" class="member-name-link">COIN_TOSS</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">The coin of the coin flip is tossed, spins on its edge and falls flat.</div>
 </dd>
 <dt><a href="pp/budgetbowl/signals/CoinFlipSignal.html" class="type-name-link" title="class in pp.budgetbowl.signals">CoinFlipSignal</a> - Record Class in <a href="pp/budgetbowl/signals/package-summary.html">pp.budgetbowl.signals</a></dt>
 <dd>
@@ -875,9 +899,17 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Creates a thick line as a rotated/scaled quad spanning <code>p1</code> to <code>p2</code>.</div>
 </dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#CROWD_BOO" class="member-name-link">CROWD_BOO</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">The crowd boos, e.g., at a foul.</div>
+</dd>
 <dt><a href="pp/budgetbowl/eventbus/Sound.html#CROWD_CHEER" class="member-name-link">CROWD_CHEER</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
 <dd>
 <div class="block">The crowd cheers about a touchdown.</div>
+</dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#CROWD_OUCH" class="member-name-link">CROWD_OUCH</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">The crowd reacts to an injury or a knockout.</div>
 </dd>
 <dt><a href="pp/budgetbowl/client/CustomizerViewModel.html" class="type-name-link" title="interface in pp.budgetbowl.client">CustomizerViewModel</a> - Interface in <a href="pp/budgetbowl/client/package-summary.html">pp.budgetbowl.client</a></dt>
 <dd>
@@ -973,9 +1005,9 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Number of rows of the standard pitch.</div>
 </dd>
-<dt><a href="pp/budgetbowl/client/MainMenuViewModel.html#DEFAULT_NAME" class="member-name-link">DEFAULT_NAME</a> - Static variable in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/MainMenuViewModel.html" title="interface in pp.budgetbowl.client">MainMenuViewModel</a></dt>
+<dt><a href="pp/budgetbowl/client/MainMenuViewModel.html#DEFAULT_HOST" class="member-name-link">DEFAULT_HOST</a> - Static variable in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/MainMenuViewModel.html" title="interface in pp.budgetbowl.client">MainMenuViewModel</a></dt>
 <dd>
-<div class="block">Game name proposed in the connection area.</div>
+<div class="block">Server address proposed in the connection area.</div>
 </dd>
 <dt><a href="pp/budgetbowl/client/MainMenuViewModel.html#DEFAULT_PORT" class="member-name-link">DEFAULT_PORT</a> - Static variable in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/MainMenuViewModel.html" title="interface in pp.budgetbowl.client">MainMenuViewModel</a></dt>
 <dd>
@@ -1120,6 +1152,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/signals/ActiveEffectResultSignal.html#diceRoll()" class="member-name-link">diceRoll()</a> - Method in record class pp.budgetbowl.signals.<a href="pp/budgetbowl/signals/ActiveEffectResultSignal.html" title="class in pp.budgetbowl.signals">ActiveEffectResultSignal</a></dt>
 <dd>
 <div class="block">Returns the value of the <a href="./pp/budgetbowl/signals/ActiveEffectResultSignal.html#param-diceRoll"><code>diceRoll</code></a> record component.</div>
+</dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#DIE_ROLL" class="member-name-link">DIE_ROLL</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">A single die is rolled.</div>
 </dd>
 <dt><a href="pp/budgetbowl/network/ClientNetworkSupport.html#disconnect()" class="member-name-link">disconnect()</a> - Method in class pp.budgetbowl.network.<a href="pp/budgetbowl/network/ClientNetworkSupport.html" title="class in pp.budgetbowl.network">ClientNetworkSupport</a></dt>
 <dd>
@@ -1464,6 +1500,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Creates a new error dialog without an additional close action.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameSound.html#errorMessage(java.lang.String)" class="member-name-link">errorMessage(String)</a> - Method in class pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameSound.html" title="class in pp.budgetbowl.app">GameSound</a></dt>
+<dd>
+<div class="block">Ignored; errors are not accompanied by a sound.</div>
+</dd>
 <dt><a href="pp/budgetbowl/eventbus/EventBus.html#errorMessage(java.lang.String)" class="member-name-link">errorMessage(String)</a> - Method in class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/EventBus.html" title="class in pp.budgetbowl.eventbus">EventBus</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="pp/util/NotificationListener.html#errorMessage(java.lang.String)" class="member-name-link">errorMessage(String)</a> - Method in interface pp.util.<a href="pp/util/NotificationListener.html" title="interface in pp.util">NotificationListener</a></dt>
@@ -1478,6 +1518,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/util/NotificationListener.html#errorMessage(K,java.lang.Object...)" class="member-name-link">errorMessage(K, Object...)</a> - Method in interface pp.util.<a href="pp/util/NotificationListener.html" title="interface in pp.util">NotificationListener</a></dt>
 <dd>
 <div class="block">Displays an error message identified by a localization key.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameSound.html#errorMessage(pp.budgetbowl.i18n.GameKey,java.lang.Object...)" class="member-name-link">errorMessage(GameKey, Object...)</a> - Method in class pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameSound.html" title="class in pp.budgetbowl.app">GameSound</a></dt>
+<dd>
+<div class="block">Ignored; errors are not accompanied by a sound.</div>
 </dd>
 <dt><a href="pp/budgetbowl/eventbus/EventBus.html#errorMessage(pp.budgetbowl.i18n.GameKey,java.lang.Object...)" class="member-name-link">errorMessage(GameKey, Object...)</a> - Method in class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/EventBus.html" title="class in pp.budgetbowl.eventbus">EventBus</a></dt>
 <dd>&nbsp;</dd>
@@ -1510,6 +1554,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/model/Effekt.html#FEDERLEICHT" class="member-name-link">FEDERLEICHT</a> - Enum constant in enum class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Effekt.html" title="enum class in pp.budgetbowl.model">Effekt</a></dt>
 <dd>
 <div class="block">Passive (Elfen-Fänger): +1 MA and +1 on catch rolls.</div>
+</dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#FIGURE_DOWN" class="member-name-link">FIGURE_DOWN</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">A figure falls to the ground, e.g., after a block.</div>
 </dd>
 <dt><a href="pp/budgetbowl/model/MatchListener.html#figureAdded(pp.budgetbowl.model.FigureView)" class="member-name-link">figureAdded(FigureView)</a> - Method in interface pp.budgetbowl.model.<a href="pp/budgetbowl/model/MatchListener.html" title="interface in pp.budgetbowl.model">MatchListener</a></dt>
 <dd>
@@ -1577,6 +1625,10 @@ loadScripts(document, 'script');</script>
 <div class="block">Formats the given log record and wraps the result in an ANSI color
  sequence determined by its log level.</div>
 </dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#FOUL" class="member-name-link">FOUL</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">A figure lying on the ground is fouled.</div>
+</dd>
 <dt><a href="pp/budgetbowl/model/ActionType.html#FOUL" class="member-name-link">FOUL</a> - Enum constant in enum class pp.budgetbowl.model.<a href="pp/budgetbowl/model/ActionType.html" title="enum class in pp.budgetbowl.model">ActionType</a></dt>
 <dd>
 <div class="block">Foul a lying opposing figure; once per turn.</div>
@@ -1605,6 +1657,10 @@ loadScripts(document, 'script');</script>
 </dl>
 <h2 class="title" id="I:G">G</h2>
 <dl class="index">
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#GAME_END" class="member-name-link">GAME_END</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">The match is over; played for both trainers, whatever the result is.</div>
+</dd>
 <dt><a href="pp/budgetbowl/app/GameAssets.html" class="type-name-link" title="interface in pp.budgetbowl.app">GameAssets</a> - Interface in <a href="pp/budgetbowl/app/package-summary.html">pp.budgetbowl.app</a></dt>
 <dd>
 <div class="block">Asset access contract for the Budget Bowl game (Softwareentwurf, Kapitel 8,
@@ -1614,9 +1670,9 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Immutable session configuration sent to clients once both trainers have joined.</div>
 </dd>
-<dt><a href="pp/budgetbowl/model/GameConfig.html#%3Cinit%3E(java.lang.String)" class="member-name-link">GameConfig(String)</a> - Constructor for record class pp.budgetbowl.model.<a href="pp/budgetbowl/model/GameConfig.html" title="class in pp.budgetbowl.model">GameConfig</a></dt>
+<dt><a href="pp/budgetbowl/model/GameConfig.html#%3Cinit%3E()" class="member-name-link">GameConfig()</a> - Constructor for record class pp.budgetbowl.model.<a href="pp/budgetbowl/model/GameConfig.html" title="class in pp.budgetbowl.model">GameConfig</a></dt>
 <dd>
-<div class="block">Creates the configuration and rejects a missing game name.</div>
+<div class="block">Creates an instance of a <code>GameConfig</code> record class.</div>
 </dd>
 <dt><a href="pp/budgetbowl/signals/GameConfiguredSignal.html" class="type-name-link" title="class in pp.budgetbowl.signals">GameConfiguredSignal</a> - Record Class in <a href="pp/budgetbowl/signals/package-summary.html">pp.budgetbowl.signals</a></dt>
 <dd>
@@ -1638,10 +1694,6 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Typed keys for user-visible Budget Bowl messages, labels and menu captions with English fallback text.</div>
 </dd>
-<dt><a href="pp/budgetbowl/model/GameConfig.html#gameName()" class="member-name-link">gameName()</a> - Method in record class pp.budgetbowl.model.<a href="pp/budgetbowl/model/GameConfig.html" title="class in pp.budgetbowl.model">GameConfig</a></dt>
-<dd>
-<div class="block">Returns the value of the <a href="./pp/budgetbowl/model/GameConfig.html#param-gameName"><code>gameName</code></a> record component.</div>
-</dd>
 <dt><a href="pp/budgetbowl/signals/GameOverSignal.html" class="type-name-link" title="class in pp.budgetbowl.signals">GameOverSignal</a> - Record Class in <a href="pp/budgetbowl/signals/package-summary.html">pp.budgetbowl.signals</a></dt>
 <dd>
 <div class="block">Announces the final score of a match.</div>
@@ -1657,6 +1709,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/client/GameOverViewModel.Outcome.html" class="type-name-link" title="enum class in pp.budgetbowl.client">GameOverViewModel.Outcome</a> - Enum Class in <a href="pp/budgetbowl/client/package-summary.html">pp.budgetbowl.client</a></dt>
 <dd>
 <div class="block">Result of the match from the view of the local coach.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameSound.html" class="type-name-link" title="class in pp.budgetbowl.app">GameSound</a> - Class in <a href="pp/budgetbowl/app/package-summary.html">pp.budgetbowl.app</a></dt>
+<dd>
+<div class="block">Sound output of the application (Softwareentwurf, Kapitel 8, Abschnitt "Soundausgabe").</div>
 </dd>
 <dt><a href="pp/budgetbowl/i18n/GameTextResolver.html" class="type-name-link" title="interface in pp.budgetbowl.i18n">GameTextResolver</a> - Interface in <a href="pp/budgetbowl/i18n/package-summary.html">pp.budgetbowl.i18n</a></dt>
 <dd>
@@ -1733,9 +1789,29 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the figure carrying the ball.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getBallCatchSound()" class="member-name-link">getBallCatchSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the ball being caught.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getBallDropSound()" class="member-name-link">getBallDropSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the ball hitting the ground and bouncing.</div>
+</dd>
 <dt><a href="pp/budgetbowl/client/DeploymentViewModel.html#getBench()" class="member-name-link">getBench()</a> - Method in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/DeploymentViewModel.html" title="interface in pp.budgetbowl.client">DeploymentViewModel</a></dt>
 <dd>
 <div class="block">Returns the own figures in reserve that are not placed in the draft (bench bar).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getBlockHit1Sound()" class="member-name-link">getBlockHit1Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the first variant of the hit when blocking.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getBlockHit2Sound()" class="member-name-link">getBlockHit2Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the second variant of the hit when blocking.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getBlockHit3Sound()" class="member-name-link">getBlockHit3Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the third variant of the hit when blocking.</div>
 </dd>
 <dt><a href="pp/budgetbowl/model/BoostFeld.html#getBoost()" class="member-name-link">getBoost()</a> - Method in class pp.budgetbowl.model.<a href="pp/budgetbowl/model/BoostFeld.html" title="class in pp.budgetbowl.model">BoostFeld</a></dt>
 <dd>&nbsp;</dd>
@@ -1762,9 +1838,18 @@ loadScripts(document, 'script');</script>
 <div class="block">Returns the boosts on all boost fields, in the order of <a href="pp/budgetbowl/model/Pitch.html#getBoostFields()"><code>Pitch.getBoostFields()</code></a>:
  on the standard pitch index 0 is the field at (7, 8) and index 1 the field at (7, 17).</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getBoostSound()" class="member-name-link">getBoostSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the magic hum of an activated rune stone or special ability.</div>
+</dd>
 <dt><a href="pp/budgetbowl/client/ClientControl.html#getCoinFlipViewModel()" class="member-name-link">getCoinFlipViewModel()</a> - Method in class pp.budgetbowl.client.<a href="pp/budgetbowl/client/ClientControl.html" title="class in pp.budgetbowl.client">ClientControl</a></dt>
 <dd>
 <div class="block">Returns the view model of the current state for the coin flip GUI.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getCoinTossSound()" class="member-name-link">getCoinTossSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the coin of the coin flip: tossed, spinning on its edge from 0.9 s and falling flat
+ from 2.7 s, timed to the <code>CoinFlipAnimation</code>.</div>
 </dd>
 <dt><a href="pp/budgetbowl/app/BudgetBowlGame.html#getControl()" class="member-name-link">getControl()</a> - Method in class pp.budgetbowl.app.<a href="pp/budgetbowl/app/BudgetBowlGame.html" title="class in pp.budgetbowl.app">BudgetBowlGame</a></dt>
 <dd>
@@ -1773,6 +1858,23 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/client/TeamPlannerViewModel.html#getCount(pp.budgetbowl.model.Figurtyp)" class="member-name-link">getCount(Figurtyp)</a> - Method in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/TeamPlannerViewModel.html" title="interface in pp.budgetbowl.client">TeamPlannerViewModel</a></dt>
 <dd>
 <div class="block">Returns how often the given figure type is already in the team.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getCrowdBooSound()" class="member-name-link">getCrowdBooSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the booing of the crowd.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getCrowdCheerSound()" class="member-name-link">getCrowdCheerSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the cheering of the crowd at a touchdown.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getCrowdLoop()" class="member-name-link">getCrowdLoop()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the steady murmur of the crowd in the stadium, a seamless loop played while the
+ stadium is shown.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getCrowdOuchSound()" class="member-name-link">getCrowdOuchSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the reaction of the crowd to an injury or a knockout.</div>
 </dd>
 <dt><a href="pp/budgetbowl/client/ClientControl.html#getCustomizerViewModel()" class="member-name-link">getCustomizerViewModel()</a> - Method in class pp.budgetbowl.client.<a href="pp/budgetbowl/client/ClientControl.html" title="class in pp.budgetbowl.client">ClientControl</a></dt>
 <dd>
@@ -1786,17 +1888,31 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the default bitmap font used for in-game UI rendering.</div>
 </dd>
-<dt><a href="pp/budgetbowl/client/MainMenuViewModel.html#getDefaultName()" class="member-name-link">getDefaultName()</a> - Method in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/MainMenuViewModel.html" title="interface in pp.budgetbowl.client">MainMenuViewModel</a></dt>
+<dt><a href="pp/budgetbowl/client/MainMenuViewModel.html#getDefaultHost()" class="member-name-link">getDefaultHost()</a> - Method in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/MainMenuViewModel.html" title="interface in pp.budgetbowl.client">MainMenuViewModel</a></dt>
 <dd>
-<div class="block">Returns the game name proposed in the connection area.</div>
+<div class="block">Returns the server address proposed in the connection area.</div>
 </dd>
 <dt><a href="pp/budgetbowl/client/MainMenuViewModel.html#getDefaultPort()" class="member-name-link">getDefaultPort()</a> - Method in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/MainMenuViewModel.html" title="interface in pp.budgetbowl.client">MainMenuViewModel</a></dt>
 <dd>
 <div class="block">Returns the port proposed in the connection area.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getDefeatTheme()" class="member-name-link">getDefeatTheme()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the defeat theme, played on the result screen after a lost match.</div>
+</dd>
 <dt><a href="pp/budgetbowl/client/ClientControl.html#getDeploymentViewModel()" class="member-name-link">getDeploymentViewModel()</a> - Method in class pp.budgetbowl.client.<a href="pp/budgetbowl/client/ClientControl.html" title="class in pp.budgetbowl.client">ClientControl</a></dt>
 <dd>
 <div class="block">Returns the view model of the current state for the deployment GUI.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getDiceRollSound()" class="member-name-link">getDiceRollSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the sound of several dice, timed to the <code>DiceRollStep</code>: rattling while the
+ dice tumble, the impact when they settle after 0.55 s.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getDieRollSound()" class="member-name-link">getDieRollSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the sound of a single die, timed to the <code>DiceRollStep</code>: rattling while the
+ die tumbles, the impact when it settles after 0.55 s.</div>
 </dd>
 <dt><a href="pp/budgetbowl/client/DeploymentViewModel.html#getDraft()" class="member-name-link">getDraft()</a> - Method in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/DeploymentViewModel.html" title="interface in pp.budgetbowl.client">DeploymentViewModel</a></dt>
 <dd>
@@ -1831,6 +1947,18 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Finds a figure of either team by its id.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getFigureDown1Sound()" class="member-name-link">getFigureDown1Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the first variant of a figure falling to the ground.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getFigureDown2Sound()" class="member-name-link">getFigureDown2Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the second variant of a figure falling to the ground.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getFigureDown3Sound()" class="member-name-link">getFigureDown3Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the third variant of a figure falling to the ground.</div>
+</dd>
 <dt><a href="pp/budgetbowl/model/MatchView.html#getFigures()" class="member-name-link">getFigures()</a> - Method in interface pp.budgetbowl.model.<a href="pp/budgetbowl/model/MatchView.html" title="interface in pp.budgetbowl.model">MatchView</a></dt>
 <dd>
 <div class="block">Returns the figures of both teams, first those of trainer 1.</div>
@@ -1863,9 +1991,26 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the trainer who kicked off the first drive of the match.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getFoul1Sound()" class="member-name-link">getFoul1Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the first variant of a kick against a figure lying on the ground.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getFoul2Sound()" class="member-name-link">getFoul2Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the second variant of a kick against a figure lying on the ground.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getGameEndSound()" class="member-name-link">getGameEndSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the final signal played for both trainers when the match is over.</div>
+</dd>
 <dt><a href="pp/budgetbowl/client/ClientControl.html#getGameOverViewModel()" class="member-name-link">getGameOverViewModel()</a> - Method in class pp.budgetbowl.client.<a href="pp/budgetbowl/client/ClientControl.html" title="class in pp.budgetbowl.client">ClientControl</a></dt>
 <dd>
 <div class="block">Returns the view model of the current state for the game over GUI.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/BudgetBowlGame.html#getGameSound()" class="member-name-link">getGameSound()</a> - Method in class pp.budgetbowl.app.<a href="pp/budgetbowl/app/BudgetBowlGame.html" title="class in pp.budgetbowl.app">BudgetBowlGame</a></dt>
+<dd>
+<div class="block">Returns the sound output, e.g., to bind the audio settings of the game menu or to start the
+ looping sounds of the stadium.</div>
 </dd>
 <dt><a href="pp/budgetbowl/client/MatchViewModel.html#getHalfTime()" class="member-name-link">getHalfTime()</a> - Method in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/MatchViewModel.html" title="interface in pp.budgetbowl.client">MatchViewModel</a></dt>
 <dd>
@@ -1874,6 +2019,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/model/Spielpartie.html#getHalfTime()" class="member-name-link">getHalfTime()</a> - Method in class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Spielpartie.html" title="class in pp.budgetbowl.model">Spielpartie</a></dt>
 <dd>
 <div class="block">Returns the current half.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getHalfTimeSound()" class="member-name-link">getHalfTimeSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the horn signal at half time.</div>
 </dd>
 <dt><a href="pp/budgetbowl/model/Pitch.html#getHeight()" class="member-name-link">getHeight()</a> - Method in class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Pitch.html" title="class in pp.budgetbowl.model">Pitch</a></dt>
 <dd>&nbsp;</dd>
@@ -1904,6 +2053,18 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="pp/budgetbowl/model/Spielfigur.html#getId()" class="member-name-link">getId()</a> - Method in class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Spielfigur.html" title="class in pp.budgetbowl.model">Spielfigur</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getInjury1Sound()" class="member-name-link">getInjury1Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the first variant of a breaking bone.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getInjury2Sound()" class="member-name-link">getInjury2Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the second variant of a breaking bone.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getInjury3Sound()" class="member-name-link">getInjury3Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the third variant of a breaking bone.</div>
+</dd>
 <dt><a href="pp/util/preference/AbstractPreferenceProperty.html#getKey()" class="member-name-link">getKey()</a> - Method in class pp.util.preference.<a href="pp/util/preference/AbstractPreferenceProperty.html" title="class in pp.util.preference">AbstractPreferenceProperty</a></dt>
 <dd>
 <div class="block">Returns the preference key associated with this property.</div>
@@ -1921,6 +2082,10 @@ loadScripts(document, 'script');</script>
 <div class="block">Returns the result of the kick-off that started this play phase, so the animator can show
  the kick, or <code>null</code> if there was none.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getKickSound()" class="member-name-link">getKickSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the kick of the kick-off.</div>
+</dd>
 <dt><a href="pp/budgetbowl/client/DecisionViewModel.html#getKind()" class="member-name-link">getKind()</a> - Method in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/DecisionViewModel.html" title="interface in pp.budgetbowl.client">DecisionViewModel</a></dt>
 <dd>
 <div class="block">Returns what a positive answer (<code>decide(true)</code>) uses.</div>
@@ -1928,6 +2093,19 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/client/HighlightView.html#getKind()" class="member-name-link">getKind()</a> - Method in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/HighlightView.html" title="interface in pp.budgetbowl.client">HighlightView</a></dt>
 <dd>
 <div class="block">Returns the kind of highlighting, which determines the colour of the frames.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getKnockout1Sound()" class="member-name-link">getKnockout1Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the first variant of a knockout.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getKnockout2Sound()" class="member-name-link">getKnockout2Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the second variant of a knockout.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getLaolaSound()" class="member-name-link">getLaolaSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the cheering of the crowd during a Mexican wave: it swells, carries on for one
+ round of the wave around the stadium (about eight seconds) and ebbs away.</div>
 </dd>
 <dt><a href="pp/budgetbowl/client/PlayViewModel.html#getLastResult()" class="member-name-link">getLastResult()</a> - Method in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/PlayViewModel.html" title="interface in pp.budgetbowl.client">PlayViewModel</a></dt>
 <dd>
@@ -1937,9 +2115,21 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the view model of the current state for the main menu GUI.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getMainTheme()" class="member-name-link">getMainTheme()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the main theme, played in the main menu.</div>
+</dd>
 <dt><a href="pp/budgetbowl/client/MatchViewModel.html#getMatch()" class="member-name-link">getMatch()</a> - Method in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/MatchViewModel.html" title="interface in pp.budgetbowl.client">MatchViewModel</a></dt>
 <dd>
 <div class="block">Returns the read-only view of the match: figures, ball, pitch and boost fields.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getMatchStartSound()" class="member-name-link">getMatchStartSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the short cheering of the crowd at the start of the match.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getMatchTheme()" class="member-name-link">getMatchTheme()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the match theme, played in the arena.</div>
 </dd>
 <dt><a href="pp/budgetbowl/client/ClientControl.html#getMatchViewModel()" class="member-name-link">getMatchViewModel()</a> - Method in class pp.budgetbowl.client.<a href="pp/budgetbowl/client/ClientControl.html" title="class in pp.budgetbowl.client">ClientControl</a></dt>
 <dd>
@@ -2050,10 +2240,30 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the passing target value.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getPassThrow1Sound()" class="member-name-link">getPassThrow1Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the first variant of the whoosh of a thrown ball.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getPassThrow2Sound()" class="member-name-link">getPassThrow2Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the second variant of the whoosh of a thrown ball.</div>
+</dd>
 <dt><a href="pp/jme/model/PreferenceRangedValueModel.html#getPercent()" class="member-name-link">getPercent()</a> - Method in class pp.jme.model.<a href="pp/jme/model/PreferenceRangedValueModel.html" title="class in pp.jme.model">PreferenceRangedValueModel</a></dt>
 <dd>
 <div class="block">Returns the current value as a normalized position within the current
  range.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getPiecePlace1Sound()" class="member-name-link">getPiecePlace1Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the first variant of a figure being placed during the deployment.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getPiecePlace2Sound()" class="member-name-link">getPiecePlace2Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the second variant of a figure being placed during the deployment.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getPiecePlace3Sound()" class="member-name-link">getPiecePlace3Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the third variant of a figure being placed during the deployment.</div>
 </dd>
 <dt><a href="pp/budgetbowl/model/MatchView.html#getPitch()" class="member-name-link">getPitch()</a> - Method in interface pp.budgetbowl.model.<a href="pp/budgetbowl/model/MatchView.html" title="interface in pp.budgetbowl.model">MatchView</a></dt>
 <dd>
@@ -2162,6 +2372,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the selected own figure, or <code>null</code> if no figure is selected.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getSelectTheme()" class="member-name-link">getSelectTheme()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the select theme, played while the teams are edited and selected.</div>
+</dd>
 <dt><a href="pp/budgetbowl/client/PlayViewModel.html#getShownFigure()" class="member-name-link">getShownFigure()</a> - Method in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/PlayViewModel.html" title="interface in pp.budgetbowl.client">PlayViewModel</a></dt>
 <dd>
 <div class="block">Returns the figure whose values are shown without selecting it (opponent or activated
@@ -2173,6 +2387,50 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="pp/budgetbowl/model/Spielfigur.html#getStatus()" class="member-name-link">getStatus()</a> - Method in class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Spielfigur.html" title="class in pp.budgetbowl.model">Spielfigur</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getStepHeavy1Sound()" class="member-name-link">getStepHeavy1Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the first variant of a footstep of a heavy figure.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getStepHeavy2Sound()" class="member-name-link">getStepHeavy2Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the second variant of a footstep of a heavy figure.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getStepHeavy3Sound()" class="member-name-link">getStepHeavy3Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the third variant of a footstep of a heavy figure.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getStepLight1Sound()" class="member-name-link">getStepLight1Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the first variant of a footstep of a light figure.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getStepLight2Sound()" class="member-name-link">getStepLight2Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the second variant of a footstep of a light figure.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getStepLight3Sound()" class="member-name-link">getStepLight3Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the third variant of a footstep of a light figure.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getStepLight4Sound()" class="member-name-link">getStepLight4Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the fourth variant of a footstep of a light figure.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getStepMedium1Sound()" class="member-name-link">getStepMedium1Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the first variant of a footstep of a figure of normal weight.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getStepMedium2Sound()" class="member-name-link">getStepMedium2Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the second variant of a footstep of a figure of normal weight.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getStepMedium3Sound()" class="member-name-link">getStepMedium3Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the third variant of a footstep of a figure of normal weight.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getStepMedium4Sound()" class="member-name-link">getStepMedium4Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the fourth variant of a footstep of a figure of normal weight.</div>
+</dd>
 <dt><a href="pp/budgetbowl/model/FigureView.html#getStrength()" class="member-name-link">getStrength()</a> - Method in interface pp.budgetbowl.model.<a href="pp/budgetbowl/model/FigureView.html" title="interface in pp.budgetbowl.model">FigureView</a></dt>
 <dd>
 <div class="block">Returns the strength (ST) including bonuses.</div>
@@ -2192,6 +2450,18 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the 16 figures of the team in the order of the team list.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getTeammateLandingSound()" class="member-name-link">getTeammateLandingSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the landing of a thrown team mate.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getTeammateScream1Sound()" class="member-name-link">getTeammateScream1Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the first variant of the scream of a thrown team mate.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getTeammateScream2Sound()" class="member-name-link">getTeammateScream2Sound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the second variant of the scream of a thrown team mate.</div>
+</dd>
 <dt><a href="pp/budgetbowl/client/ClientControl.html#getTeamPlannerViewModel()" class="member-name-link">getTeamPlannerViewModel()</a> - Method in class pp.budgetbowl.client.<a href="pp/budgetbowl/client/ClientControl.html" title="class in pp.budgetbowl.client">ClientControl</a></dt>
 <dd>
 <div class="block">Returns the view model of the current state for the team planner GUI.</div>
@@ -2203,6 +2473,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/model/Trainer.html#getTouchdowns()" class="member-name-link">getTouchdowns()</a> - Method in class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Trainer.html" title="class in pp.budgetbowl.model">Trainer</a></dt>
 <dd>
 <div class="block">Returns the number of touchdowns scored.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getTouchdownSound()" class="member-name-link">getTouchdownSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the sparks of a touchdown.</div>
 </dd>
 <dt><a href="pp/budgetbowl/model/Spielpartie.html#getTrainer1()" class="member-name-link">getTrainer1()</a> - Method in class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Spielpartie.html" title="class in pp.budgetbowl.model">Spielpartie</a></dt>
 <dd>
@@ -2219,6 +2493,18 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/model/Spielpartie.html#getTurn()" class="member-name-link">getTurn()</a> - Method in class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Spielpartie.html" title="class in pp.budgetbowl.model">Spielpartie</a></dt>
 <dd>
 <div class="block">Returns the number of the running turn within the half.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getTurnStartSound()" class="member-name-link">getTurnStartSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the short horn at the beginning of the own turn.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getUiClickSound()" class="member-name-link">getUiClickSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the click of a button of the user interface.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getUiHoverSound()" class="member-name-link">getUiHoverSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the quiet tick when the mouse moves over a button of the user interface.</div>
 </dd>
 <dt><a href="pp/budgetbowl/model/Boost.html#getValue()" class="member-name-link">getValue()</a> - Method in enum class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Boost.html" title="enum class in pp.budgetbowl.model">Boost</a></dt>
 <dd>
@@ -2240,15 +2526,27 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the current version counter.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getVictoryTheme()" class="member-name-link">getVictoryTheme()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the victory theme, played on the result screen after a won match.</div>
+</dd>
 <dt><a href="pp/budgetbowl/client/ClientControl.html#getWaitingViewModel()" class="member-name-link">getWaitingViewModel()</a> - Method in class pp.budgetbowl.client.<a href="pp/budgetbowl/client/ClientControl.html" title="class in pp.budgetbowl.client">ClientControl</a></dt>
 <dd>
 <div class="block">Returns the view model of the current state for the waiting GUI.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getWhistleSound()" class="member-name-link">getWhistleSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the whistle of the referee.</div>
 </dd>
 <dt><a href="pp/budgetbowl/model/Pitch.html#getWidth()" class="member-name-link">getWidth()</a> - Method in class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Pitch.html" title="class in pp.budgetbowl.model">Pitch</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="pp/budgetbowl/model/PitchView.html#getWidth()" class="member-name-link">getWidth()</a> - Method in interface pp.budgetbowl.model.<a href="pp/budgetbowl/model/PitchView.html" title="interface in pp.budgetbowl.model">PitchView</a></dt>
 <dd>
 <div class="block">Returns the number of columns.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#getWilhelmScreamSound()" class="member-name-link">getWilhelmScreamSound()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Returns the Wilhelm scream, a rare variant of the scream of a thrown team mate.</div>
 </dd>
 <dt><a href="pp/budgetbowl/app/gui/GUI.html" class="type-name-link" title="class in pp.budgetbowl.app.gui">GUI</a> - Class in <a href="pp/budgetbowl/app/gui/package-summary.html">pp.budgetbowl.app.gui</a></dt>
 <dd>
@@ -2258,6 +2556,11 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">The visual style of the Budget Bowl GUI (our addition to the Softwareentwurf, Kapitel 8), following
  the style guide: wood, iron and parchment instead of glass, fonts with a medieval touch.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/gui/GuiStyle.ButtonSounds.html" class="type-name-link" title="interface in pp.budgetbowl.app.gui">GuiStyle.ButtonSounds</a> - Interface in <a href="pp/budgetbowl/app/gui/package-summary.html">pp.budgetbowl.app.gui</a></dt>
+<dd>
+<div class="block">Sounds of buttons: a click when a button is clicked and a quiet tick when the mouse moves over
+ an enabled button.</div>
 </dd>
 </dl>
 <h2 class="title" id="I:H">H</h2>
@@ -2545,10 +2848,14 @@ loadScripts(document, 'script');</script>
 <div class="block">Read-only view of the fields to be highlighted on the pitch, observed by the
  <code>HighlightSynchronizer</code>.</div>
 </dd>
-<dt><a href="pp/budgetbowl/app/BudgetBowlGame.html#hostGame(java.lang.String,int)" class="member-name-link">hostGame(String, int)</a> - Method in class pp.budgetbowl.app.<a href="pp/budgetbowl/app/BudgetBowlGame.html" title="class in pp.budgetbowl.app">BudgetBowlGame</a></dt>
+<dt><a href="pp/budgetbowl/app/BudgetBowlGame.html#hostGame(int)" class="member-name-link">hostGame(int)</a> - Method in class pp.budgetbowl.app.<a href="pp/budgetbowl/app/BudgetBowlGame.html" title="class in pp.budgetbowl.app">BudgetBowlGame</a></dt>
 <dd>
-<div class="block">Hosts a game: triggers <code>ui:toggleHost(name, port)</code> on the client control and lets
+<div class="block">Hosts a game: triggers <code>ui:toggleHost(port)</code> on the client control and lets
  the <code>SessionCoordinator</code> start the local server and connect to it.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/gui/GuiStyle.ButtonSounds.html#hover()" class="member-name-link">hover()</a> - Method in interface pp.budgetbowl.app.gui.<a href="pp/budgetbowl/app/gui/GuiStyle.ButtonSounds.html" title="interface in pp.budgetbowl.app.gui">GuiStyle.ButtonSounds</a></dt>
+<dd>
+<div class="block">Plays the tick when the mouse moves over a button.</div>
 </dd>
 </dl>
 <h2 class="title" id="I:I">I</h2>
@@ -2645,6 +2952,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns a defensive copy of the server-assigned figure IDs.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameSound.html#infoMessage(java.lang.String)" class="member-name-link">infoMessage(String)</a> - Method in class pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameSound.html" title="class in pp.budgetbowl.app">GameSound</a></dt>
+<dd>
+<div class="block">Ignored; only the start of the own turn is accompanied by a sound.</div>
+</dd>
 <dt><a href="pp/budgetbowl/eventbus/EventBus.html#infoMessage(java.lang.String)" class="member-name-link">infoMessage(String)</a> - Method in class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/EventBus.html" title="class in pp.budgetbowl.eventbus">EventBus</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="pp/util/NotificationListener.html#infoMessage(java.lang.String)" class="member-name-link">infoMessage(String)</a> - Method in interface pp.util.<a href="pp/util/NotificationListener.html" title="interface in pp.util">NotificationListener</a></dt>
@@ -2659,6 +2970,11 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/util/NotificationListener.html#infoMessage(K,java.lang.Object...)" class="member-name-link">infoMessage(K, Object...)</a> - Method in interface pp.util.<a href="pp/util/NotificationListener.html" title="interface in pp.util">NotificationListener</a></dt>
 <dd>
 <div class="block">Displays an informational message identified by a localization key.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameSound.html#infoMessage(pp.budgetbowl.i18n.GameKey,java.lang.Object...)" class="member-name-link">infoMessage(GameKey, Object...)</a> - Method in class pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameSound.html" title="class in pp.budgetbowl.app">GameSound</a></dt>
+<dd>
+<div class="block">Plays a short horn when the client reports that the own turn begins; ignores all other
+ messages.</div>
 </dd>
 <dt><a href="pp/budgetbowl/eventbus/EventBus.html#infoMessage(pp.budgetbowl.i18n.GameKey,java.lang.Object...)" class="member-name-link">infoMessage(GameKey, Object...)</a> - Method in class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/EventBus.html" title="class in pp.budgetbowl.eventbus">EventBus</a></dt>
 <dd>&nbsp;</dd>
@@ -2701,6 +3017,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/jme/dialog/WaitDialog.html#initializeDialog()" class="member-name-link">initializeDialog()</a> - Method in class pp.jme.dialog.<a href="pp/jme/dialog/WaitDialog.html" title="class in pp.jme.dialog">WaitDialog</a></dt>
 <dd>
 <div class="block">Constructs the status label and installs the future-monitor control.</div>
+</dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#INJURY" class="member-name-link">INJURY</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">A fallen figure is injured.</div>
 </dd>
 <dt><a href="pp/budgetbowl/app/gui/GuiStyle.html#install()" class="member-name-link">install()</a> - Static method in class pp.budgetbowl.app.gui.<a href="pp/budgetbowl/app/gui/GuiStyle.html" title="class in pp.budgetbowl.app.gui">GuiStyle</a></dt>
 <dd>
@@ -2907,16 +3227,16 @@ loadScripts(document, 'script');</script>
 <dl class="index">
 <dt><a href="pp/budgetbowl/client/ClientControl.html#join(java.lang.String,int)" class="member-name-link">join(String, int)</a> - Method in class pp.budgetbowl.client.<a href="pp/budgetbowl/client/ClientControl.html" title="class in pp.budgetbowl.client">ClientControl</a></dt>
 <dd>
-<div class="block"><code>ui:join(name, port)</code>: joins a hosted game.</div>
+<div class="block"><code>ui:join(host, port)</code>: joins a hosted game.</div>
 </dd>
 <dt><a href="pp/budgetbowl/app/BudgetBowlGame.html#joinGame(java.lang.String,int)" class="member-name-link">joinGame(String, int)</a> - Method in class pp.budgetbowl.app.<a href="pp/budgetbowl/app/BudgetBowlGame.html" title="class in pp.budgetbowl.app">BudgetBowlGame</a></dt>
 <dd>
-<div class="block">Joins a game: triggers <code>ui:join(name, port)</code> on the client control and lets the
+<div class="block">Joins a game: triggers <code>ui:join(host, port)</code> on the client control and lets the
  <code>SessionCoordinator</code> connect to the server.</div>
 </dd>
-<dt><a href="pp/budgetbowl/network/ClientNetworkSupport.html#joinGame(java.lang.String,java.lang.String,int)" class="member-name-link">joinGame(String, String, int)</a> - Method in class pp.budgetbowl.network.<a href="pp/budgetbowl/network/ClientNetworkSupport.html" title="class in pp.budgetbowl.network">ClientNetworkSupport</a></dt>
+<dt><a href="pp/budgetbowl/network/ClientNetworkSupport.html#joinGame(java.lang.String,int)" class="member-name-link">joinGame(String, int)</a> - Method in class pp.budgetbowl.network.<a href="pp/budgetbowl/network/ClientNetworkSupport.html" title="class in pp.budgetbowl.network">ClientNetworkSupport</a></dt>
 <dd>
-<div class="block">Connects to a Battleship server and starts the logical client session.</div>
+<div class="block">Connects to a Budget Bowl server and starts the logical client session.</div>
 </dd>
 <dt><a href="pp/budgetbowl/signals/JoinRejectedSignal.html" class="type-name-link" title="class in pp.budgetbowl.signals">JoinRejectedSignal</a> - Record Class in <a href="pp/budgetbowl/signals/package-summary.html">pp.budgetbowl.signals</a></dt>
 <dd>
@@ -2929,6 +3249,10 @@ loadScripts(document, 'script');</script>
 </dl>
 <h2 class="title" id="I:K">K</h2>
 <dl class="index">
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#KICK" class="member-name-link">KICK</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">The ball is kicked off.</div>
+</dd>
 <dt><a href="pp/budgetbowl/signals/DriveStartedSignal.html#kicking()" class="member-name-link">kicking()</a> - Method in record class pp.budgetbowl.signals.<a href="pp/budgetbowl/signals/DriveStartedSignal.html" title="class in pp.budgetbowl.signals">DriveStartedSignal</a></dt>
 <dd>
 <div class="block">Returns the value of the <a href="./pp/budgetbowl/signals/DriveStartedSignal.html#param-kicking"><code>kicking</code></a> record component.</div>
@@ -2977,6 +3301,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Knocks the standing figure down.</div>
 </dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#KNOCKOUT" class="member-name-link">KNOCKOUT</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">A fallen figure is knocked out.</div>
+</dd>
 <dt><a href="pp/budgetbowl/model/Zustand.html#KO" class="member-name-link">KO</a> - Enum constant in enum class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Zustand.html" title="enum class in pp.budgetbowl.model">Zustand</a></dt>
 <dd>
 <div class="block">Knocked out; waits in the KO box until it recovers.</div>
@@ -3016,6 +3344,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the value of the <a href="./pp/budgetbowl/signals/KickResultSignal.html#param-landing"><code>landing</code></a> record component.</div>
 </dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#LAOLA" class="member-name-link">LAOLA</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">The crowd does a Mexican wave once around the stadium; lasts as long as the wave.</div>
+</dd>
 <dt><a href="pp/jme/dialog/Dialog.html#lazy-ui-construction-heading" class="search-tag-link">Lazy UI construction</a> - Search tag in class pp.jme.dialog.Dialog</dt>
 <dd>Section</dd>
 <dt><a href="pp/budgetbowl/model/Spielfigur.html#leavePitch(pp.budgetbowl.model.Zustand)" class="member-name-link">leavePitch(Zustand)</a> - Method in class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Spielfigur.html" title="class in pp.budgetbowl.model">Spielfigur</a></dt>
@@ -3042,6 +3374,32 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Returns the saved appearance of the given figure type or <a href="pp/budgetbowl/client/Appearance.html#DEFAULT"><code>Appearance.DEFAULT</code></a>.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadArenaGround()" class="member-name-link">loadArenaGround()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the painted ground close to the stadium (see <code>ArenaGround</code>): a square picture of
+ 120 units around the middle of the pitch, its top row towards +z.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadArenaGroundFar()" class="member-name-link">loadArenaGroundFar()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the painted land around the stadium up to the horizon (see <code>ArenaGround</code>): a
+ square picture of 1400 units around the middle of the pitch, its top row towards +z.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadArenaGroundFarGlow()" class="member-name-link">loadArenaGroundFarGlow()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the glowing lava of the land around the stadium, matching
+ <a href="pp/budgetbowl/app/GameAssets.html#loadArenaGroundFar()"><code>GameAssets.loadArenaGroundFar()</code></a>.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadArenaGroundGlow()" class="member-name-link">loadArenaGroundGlow()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the glowing lava of the ground around the stadium, matching
+ <a href="pp/budgetbowl/app/GameAssets.html#loadArenaGround()"><code>GameAssets.loadArenaGround()</code></a>: black everywhere except in the glowing cracks.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadArenaSky()" class="member-name-link">loadArenaSky()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the painted evening panorama around the arena (see <code>ArenaSky</code>): an
+ equirectangular image with an aspect ratio of 2:1, once around the arena from left to
+ right, from the zenith at the top to straight down at the bottom.</div>
+</dd>
 <dt><a href="pp/budgetbowl/app/GameAssets.html#loadAtmosphereMaterial()" class="member-name-link">loadAtmosphereMaterial()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
 <dd>
 <div class="block">Loads the material of the post-processing filter for color grading, vignette and film
@@ -3059,6 +3417,51 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Loads a preset team for a demonstration: in the team editor its race and figures, in the
  deployment its formation.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadElfElfenlordModel()" class="member-name-link">loadElfElfenlordModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#ELF_ELFENLORD"><code>Figurtyp.ELF_ELFENLORD</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadElfFaengerModel()" class="member-name-link">loadElfFaengerModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#ELF_FAENGER"><code>Figurtyp.ELF_FAENGER</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadElfHeilerinModel()" class="member-name-link">loadElfHeilerinModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#ELF_HEILERIN"><code>Figurtyp.ELF_HEILERIN</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadElfKlingentaenzerModel()" class="member-name-link">loadElfKlingentaenzerModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#ELF_KLINGENTAENZER"><code>Figurtyp.ELF_KLINGENTAENZER</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadElfLinienelfModel()" class="member-name-link">loadElfLinienelfModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#ELF_LINIENELF"><code>Figurtyp.ELF_LINIENELF</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadElfWaechterModel()" class="member-name-link">loadElfWaechterModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#ELF_WAECHTER"><code>Figurtyp.ELF_WAECHTER</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadElfWaldlaeuferModel()" class="member-name-link">loadElfWaldlaeuferModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#ELF_WALDLAEUFER"><code>Figurtyp.ELF_WALDLAEUFER</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadElfWerferModel()" class="member-name-link">loadElfWerferModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#ELF_WERFER"><code>Figurtyp.ELF_WERFER</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadFireLoop()" class="member-name-link">loadFireLoop()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the crackling of a brazier, a seamless, positional loop attached to a brazier, so it
+ is only loud when the camera is close to it.</div>
 </dd>
 <dt><a href="pp/budgetbowl/app/GameAssets.html#loadFootballModel()" class="member-name-link">loadFootballModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
 <dd>
@@ -3079,6 +3482,46 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/app/GameAssets.html#loadMainMenuBackground()" class="member-name-link">loadMainMenuBackground()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
 <dd>
 <div class="block">Loads the background image of the main menu.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadMenschBlitzerModel()" class="member-name-link">loadMenschBlitzerModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#MENSCH_BLITZER"><code>Figurtyp.MENSCH_BLITZER</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadMenschFaengerModel()" class="member-name-link">loadMenschFaengerModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#MENSCH_FAENGER"><code>Figurtyp.MENSCH_FAENGER</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadMenschHalblingModel()" class="member-name-link">loadMenschHalblingModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#MENSCH_HALBLING"><code>Figurtyp.MENSCH_HALBLING</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadMenschKapitaenModel()" class="member-name-link">loadMenschKapitaenModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#MENSCH_KAPITAEN"><code>Figurtyp.MENSCH_KAPITAEN</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadMenschLinienspielerModel()" class="member-name-link">loadMenschLinienspielerModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#MENSCH_LINIENSPIELER"><code>Figurtyp.MENSCH_LINIENSPIELER</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadMenschOgerModel()" class="member-name-link">loadMenschOgerModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#MENSCH_OGER"><code>Figurtyp.MENSCH_OGER</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadMenschRitterModel()" class="member-name-link">loadMenschRitterModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#MENSCH_RITTER"><code>Figurtyp.MENSCH_RITTER</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadMenschWerferModel()" class="member-name-link">loadMenschWerferModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#MENSCH_WERFER"><code>Figurtyp.MENSCH_WERFER</code></a> (conventions as for
+ <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
 </dd>
 <dt><a href="pp/budgetbowl/app/GameAssets.html#loadOrkBerserkerModel()" class="member-name-link">loadOrkBerserkerModel()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
 <dd>
@@ -3164,6 +3607,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Loads the model of <a href="pp/budgetbowl/model/Figurtyp.html#SKAVEN_WERFER"><code>Figurtyp.SKAVEN_WERFER</code></a> (conventions as for
  <a href="pp/budgetbowl/app/GameAssets.html#loadOrkGoblinModel()"><code>GameAssets.loadOrkGoblinModel()</code></a>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameAssets.html#loadSkyMaterial()" class="member-name-link">loadSkyMaterial()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
+<dd>
+<div class="block">Loads the material for a sky drawn from a single image (sphere or equirectangular map).</div>
 </dd>
 <dt><a href="pp/budgetbowl/app/GameAssets.html#loadStadiumEngraving()" class="member-name-link">loadStadiumEngraving()</a> - Method in interface pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameAssets.html" title="interface in pp.budgetbowl.app">GameAssets</a></dt>
 <dd>
@@ -3530,6 +3977,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Field within passing range.</div>
 </dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#PASS_THROW" class="member-name-link">PASS_THROW</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">The ball is thrown or handed off.</div>
+</dd>
 <dt><a href="pp/budgetbowl/model/Boost.html#PASSFAEHIGKEIT" class="member-name-link">PASSFAEHIGKEIT</a> - Enum constant in enum class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Boost.html" title="enum class in pp.budgetbowl.model">Boost</a></dt>
 <dd>
 <div class="block">Passing (PA), a target value: a bonus lowers it.</div>
@@ -3560,6 +4011,10 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="pp/util/preference/AbstractPreferenceProperty.html#persistence-model-heading" class="search-tag-link">Persistence model</a> - Search tag in class pp.util.preference.AbstractPreferenceProperty</dt>
 <dd>Section</dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#PIECE_PLACE" class="member-name-link">PIECE_PLACE</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">A figure is placed on the pitch during the deployment.</div>
+</dd>
 <dt><a href="pp/budgetbowl/model/Pitch.html" class="type-name-link" title="class in pp.budgetbowl.model">Pitch</a> - Class in <a href="pp/budgetbowl/model/package-summary.html">pp.budgetbowl.model</a></dt>
 <dd>
 <div class="block">The pitch with its figures, the ball and the boost fields.</div>
@@ -3595,6 +4050,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/client/AnimationListener.html#playAnimation(pp.budgetbowl.signals.ActionResultSignal)" class="member-name-link">playAnimation(ActionResultSignal)</a> - Method in interface pp.budgetbowl.client.<a href="pp/budgetbowl/client/AnimationListener.html" title="interface in pp.budgetbowl.client">AnimationListener</a></dt>
 <dd>
 <div class="block">Called when an action result is to be animated (operation <code>playAnimation(s)</code>).</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameSound.html#playSound(pp.budgetbowl.eventbus.Sound)" class="member-name-link">playSound(Sound)</a> - Method in class pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameSound.html" title="class in pp.budgetbowl.app">GameSound</a></dt>
+<dd>
+<div class="block">Plays the sound effect for the given sound event if sound effects are enabled.</div>
 </dd>
 <dt><a href="pp/budgetbowl/eventbus/EventBus.html#playSound(pp.budgetbowl.eventbus.Sound)" class="member-name-link">playSound(Sound)</a> - Method in class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/EventBus.html" title="class in pp.budgetbowl.eventbus">EventBus</a></dt>
 <dd>&nbsp;</dd>
@@ -3886,7 +4345,9 @@ loadScripts(document, 'script');</script>
 <dd>Section</dd>
 <dt><a href="pp/budgetbowl/app/BudgetBowlGame.html#requestClose(boolean)" class="member-name-link">requestClose(boolean)</a> - Method in class pp.budgetbowl.app.<a href="pp/budgetbowl/app/BudgetBowlGame.html" title="class in pp.budgetbowl.app">BudgetBowlGame</a></dt>
 <dd>
-<div class="block">Suppresses the default Escape-key shutdown behavior.</div>
+<div class="block">Quits the game when the trainer closes the window (the "x" of the window): triggers
+ <code>ui:quitApplication()</code> and stops the application, like "Quit" in the main menu and in
+ the game menu.</div>
 </dd>
 <dt><a href="pp/budgetbowl/client/DecisionKind.html#REROLL" class="member-name-link">REROLL</a> - Enum constant in enum class pp.budgetbowl.client.<a href="pp/budgetbowl/client/DecisionKind.html" title="enum class in pp.budgetbowl.client">DecisionKind</a></dt>
 <dd>
@@ -4038,6 +4499,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/model/Pitch.html#setBoosts(pp.budgetbowl.model.Boost%5B%5D)" class="member-name-link">setBoosts(Boost[])</a> - Method in class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Pitch.html" title="class in pp.budgetbowl.model">Pitch</a></dt>
 <dd>
 <div class="block">Takes over the boosts sent by the server; used by the client.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/gui/GuiStyle.html#setButtonSounds(pp.budgetbowl.app.gui.GuiStyle.ButtonSounds)" class="member-name-link">setButtonSounds(GuiStyle.ButtonSounds)</a> - Static method in class pp.budgetbowl.app.gui.<a href="pp/budgetbowl/app/gui/GuiStyle.html" title="class in pp.budgetbowl.app.gui">GuiStyle</a></dt>
+<dd>
+<div class="block">Installs the sounds played by all buttons.</div>
 </dd>
 <dt><a href="pp/jme/model/PreferenceCheckboxModel.html#setChecked(boolean)" class="member-name-link">setChecked(boolean)</a> - Method in class pp.jme.model.<a href="pp/jme/model/PreferenceCheckboxModel.html" title="class in pp.jme.model">PreferenceCheckboxModel</a></dt>
 <dd>
@@ -4201,6 +4666,11 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Starts the embedded Budget Bowl server on the given port.</div>
 </dd>
+<dt><a href="pp/budgetbowl/app/GameSound.html#startLoop(com.jme3.audio.AudioNode)" class="member-name-link">startLoop(AudioNode)</a> - Method in class pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameSound.html" title="class in pp.budgetbowl.app">GameSound</a></dt>
+<dd>
+<div class="block">Starts a looping sound, e.g., the murmur of the crowd or the crackling of a brazier, and
+ keeps it running until <a href="pp/budgetbowl/app/GameSound.html#stopLoop(com.jme3.audio.AudioNode)"><code>GameSound.stopLoop(AudioNode)</code></a>.</div>
+</dd>
 <dt><a href="pp/budgetbowl/model/Spielpartie.html#startSecondHalf()" class="member-name-link">startSecondHalf()</a> - Method in class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Spielpartie.html" title="class in pp.budgetbowl.model">Spielpartie</a></dt>
 <dd>
 <div class="block">Starts the second half: the ball leaves play, all figures return from the pitch to the
@@ -4232,6 +4702,18 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Standing on the pitch.</div>
 </dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#STEP_HEAVY" class="member-name-link">STEP_HEAVY</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">A heavy figure (e.g., troll, ogre) reaches the next field.</div>
+</dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#STEP_LIGHT" class="member-name-link">STEP_LIGHT</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">A light figure (e.g., goblin, elf) reaches the next field.</div>
+</dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#STEP_MEDIUM" class="member-name-link">STEP_MEDIUM</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">A figure of normal weight reaches the next field.</div>
+</dd>
 <dt><a href="pp/budgetbowl/model/Effekt.html#STERNENSPRUNG" class="member-name-link">STERNENSPRUNG</a> - Enum constant in enum class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Effekt.html" title="enum class in pp.budgetbowl.model">Effekt</a></dt>
 <dd>
 <div class="block">Active (Elfenlord): jumps up to 3 fields, also over figures, and then moves on.</div>
@@ -4239,6 +4721,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/network/ServerNetworkSupport.html#stop()" class="member-name-link">stop()</a> - Method in class pp.budgetbowl.network.<a href="pp/budgetbowl/network/ServerNetworkSupport.html" title="class in pp.budgetbowl.network">ServerNetworkSupport</a></dt>
 <dd>
 <div class="block">Stops the managed embedded server if one exists.</div>
+</dd>
+<dt><a href="pp/budgetbowl/app/GameSound.html#stopLoop(com.jme3.audio.AudioNode)" class="member-name-link">stopLoop(AudioNode)</a> - Method in class pp.budgetbowl.app.<a href="pp/budgetbowl/app/GameSound.html" title="class in pp.budgetbowl.app">GameSound</a></dt>
+<dd>
+<div class="block">Stops a looping sound started with <a href="pp/budgetbowl/app/GameSound.html#startLoop(com.jme3.audio.AudioNode)"><code>GameSound.startLoop(AudioNode)</code></a>.</div>
 </dd>
 <dt><a href="pp/budgetbowl/signals/SubmissionResultSignal.html" class="type-name-link" title="class in pp.budgetbowl.signals">SubmissionResultSignal</a> - Record Class in <a href="pp/budgetbowl/signals/package-summary.html">pp.budgetbowl.signals</a></dt>
 <dd>
@@ -4327,6 +4813,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Validates and stores the components of this TeamConfirmedSignal record.</div>
 </dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#TEAMMATE_LANDING" class="member-name-link">TEAMMATE_LANDING</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">A thrown team mate lands.</div>
+</dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#TEAMMATE_SCREAM" class="member-name-link">TEAMMATE_SCREAM</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">A thrown team mate screams in the air.</div>
+</dd>
 <dt><a href="pp/budgetbowl/client/TeamPlannerViewModel.html" class="type-name-link" title="interface in pp.budgetbowl.client">TeamPlannerViewModel</a> - Interface in <a href="pp/budgetbowl/client/package-summary.html">pp.budgetbowl.client</a></dt>
 <dd>
 <div class="block">Read-only view model for the team planner of the team editor (TeamPlannerGui).</div>
@@ -4409,9 +4903,9 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Title of the network configuration dialog.</div>
 </dd>
-<dt><a href="pp/budgetbowl/client/ClientControl.html#toggleHost(java.lang.String,int)" class="member-name-link">toggleHost(String, int)</a> - Method in class pp.budgetbowl.client.<a href="pp/budgetbowl/client/ClientControl.html" title="class in pp.budgetbowl.client">ClientControl</a></dt>
+<dt><a href="pp/budgetbowl/client/ClientControl.html#toggleHost(int)" class="member-name-link">toggleHost(int)</a> - Method in class pp.budgetbowl.client.<a href="pp/budgetbowl/client/ClientControl.html" title="class in pp.budgetbowl.client">ClientControl</a></dt>
 <dd>
-<div class="block"><code>ui:toggleHost(name, port)</code>: hosts a game or, if one is hosted, closes it again.</div>
+<div class="block"><code>ui:toggleHost(port)</code>: hosts a game or, if one is hosted, closes it again.</div>
 </dd>
 <dt><a href="pp/util/CoordinatePairTokenizer.html#tokens(java.lang.String)" class="member-name-link">tokens(String)</a> - Method in class pp.util.<a href="pp/util/CoordinatePairTokenizer.html" title="class in pp.util">CoordinatePairTokenizer</a></dt>
 <dd>
@@ -4685,6 +5179,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Creates an instance of a <code>TouchbackSignal</code> record class.</div>
 </dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#TOUCHDOWN" class="member-name-link">TOUCHDOWN</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">Sparks of a touchdown.</div>
+</dd>
 <dt><a href="pp/budgetbowl/client/ClientControl.html#touchdownAnimationFinished()" class="member-name-link">touchdownAnimationFinished()</a> - Method in class pp.budgetbowl.client.<a href="pp/budgetbowl/client/ClientControl.html" title="class in pp.budgetbowl.client">ClientControl</a></dt>
 <dd>
 <div class="block">Called by the GUI when the animation of a touchdown has ended: the held back server signals
@@ -4714,6 +5212,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="pp/budgetbowl/signals/TurnStartedSignal.html#turn()" class="member-name-link">turn()</a> - Method in record class pp.budgetbowl.signals.<a href="pp/budgetbowl/signals/TurnStartedSignal.html" title="class in pp.budgetbowl.signals">TurnStartedSignal</a></dt>
 <dd>
 <div class="block">Returns the value of the <a href="./pp/budgetbowl/signals/TurnStartedSignal.html#param-turn"><code>turn</code></a> record component.</div>
+</dd>
+<dt><a href="pp/budgetbowl/eventbus/Sound.html#TURN_START" class="member-name-link">TURN_START</a> - Enum constant in enum class pp.budgetbowl.eventbus.<a href="pp/budgetbowl/eventbus/Sound.html" title="enum class in pp.budgetbowl.eventbus">Sound</a></dt>
+<dd>
+<div class="block">The turn of the local coach begins.</div>
 </dd>
 <dt><a href="pp/budgetbowl/model/Spielpartie.html#TURNS_PER_HALF" class="member-name-link">TURNS_PER_HALF</a> - Static variable in class pp.budgetbowl.model.<a href="pp/budgetbowl/model/Spielpartie.html" title="class in pp.budgetbowl.model">Spielpartie</a></dt>
 <dd>
